@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**vixkeshav/vixkeshav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey there! 👋
 
-Here are some ideas to get you started:
+I'm Keshav, currently learning full-stack web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building projects while learning and turning ideas into real applications.  
+My focus is on understanding both frontend and backend development step by step.
+
+Tech I’m learning: React, JavaScript/TypeScript, Node.js, Express, MongoDB.  
+I also have a strong interest in clean UI and user experience.
+
+🔗 LinkedIn: https://www.linkedin.com/in/uixkeshav
+
+Always learning, always building 🚀
+
